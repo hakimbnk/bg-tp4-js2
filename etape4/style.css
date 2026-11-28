@@ -1,0 +1,52 @@
+#table_container {
+    font-family: Calibri, Arial, sans-serif;
+    width: 80%;
+    margin: 40px auto;
+    background: #fff;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #007bba;
+    color: #fff;
+    padding: 10px;
+    font-size: 14px;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    font-size: 13px;
+}
+
+.col_number {
+    text-align: center;
+    width: 60px;
+}
+
+.col_chkbox {
+    text-align: center;
+    width: 70px;
+}
+
+.col_text {
+    text-align: left;
+}
+
+/* Espace résumé */
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background: #eee;
+    padding: 0 10px;
+    font-size: 13px;
+    border-bottom: 1px solid #ddd;
+}
+
+#container_summary p {
+    margin: 8px 0;
+}

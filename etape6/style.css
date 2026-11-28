@@ -1,0 +1,107 @@
+#table_container {
+    font-family: Calibri, Arial, sans-serif;
+    width: 80%;
+    margin: 40px auto;
+    background: #fff;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #007bba;
+    color: #fff;
+    padding: 10px;
+    font-size: 14px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 13px;
+}
+
+.col_number {
+    text-align: center;
+    width: 60px;
+}
+
+.col_chkbox {
+    text-align: center;
+    width: 70px;
+}
+
+.col_text {
+    text-align: left;
+}
+
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background: #eee;
+    padding: 0 10px;
+    font-size: 13px;
+    border-bottom: 1px solid #ddd;
+}
+
+#container_summary p {
+    margin: 8px 0;
+}
+
+#form_container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.form_group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex: 1;
+}
+
+.form_label {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.form_field {
+    flex: 1;
+    min-width: 0;
+    padding: 4px;
+    border: 1px solid #333;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    padding: 6px 10px;
+    font-weight: bold;
+    font-size: 12px;
+    color: #fff;
+}
+
+.btn-add {
+    background: #00b300;
+}
+
+.btn-del {
+    background: #ff0000;
+}
+
+.btn-consol {
+    background: #c08a00;
+}
+
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 15px 10px;
+}
